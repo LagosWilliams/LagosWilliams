@@ -1,16 +1,16 @@
-## Hi there 👋
+# Sup, I'm LagosWilliams
 
-<!--
-**LagosWilliams/LagosWilliams** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer who loves electronics and drums
 
-Here are some ideas to get you started:
+- Lua, Perl, JavaScript & Node.js, Rust, SQL, Python & PyTorch, PHP
+- Into football
+- Weekends are for side projects and long walks
+- ⚡ I own more keyboards than desks.
+- 📍 Around Seoul, South Korea
+- 📚 Learning C and Elixir
+- 🔨 Building a side project that keeps growing
+- Speaks Hungarian, Mandarin & a bit of Italian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
